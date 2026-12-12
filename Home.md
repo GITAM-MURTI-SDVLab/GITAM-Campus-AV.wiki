@@ -29,6 +29,17 @@ Recordings are organized by **session date** (`2025_09_14/` and `2026_01_14/`), 
 
 ---
 
+## Multi-Sensor ROS 2 Bag Playback Preview
+
+Synchronized RGB camera, depth map, and Velodyne VLP-16 3D LiDAR point-cloud playback recorded on the GITAM University campus:
+
+[![RViz Multi-Sensor Capture: Camera, Depth & Velodyne VLP-16](https://raw.githubusercontent.com/GITAM-MURTI-SDVLab/GITAM-Campus-AV/main/assets/portfolio/rviz_multisensor_preview.webp)](https://github.com/GITAM-MURTI-SDVLab/GITAM-Campus-AV/releases/download/portfolio-media/ros_bag_gitam_full_1x.mp4)
+
+- **Watch Full 1× HD Playback (105 s):** [ros_bag_gitam_full_1x.mp4](https://github.com/GITAM-MURTI-SDVLab/GITAM-Campus-AV/releases/download/portfolio-media/ros_bag_gitam_full_1x.mp4)
+- **Fast 2× Preview Clip (53 s):** [ros_bag_gitam_timelapse.mp4](https://raw.githubusercontent.com/GITAM-MURTI-SDVLab/GITAM-Campus-AV/main/assets/portfolio/ros_bag_gitam_timelapse.mp4)
+
+---
+
 ## Explore This Wiki
 1. [[Quickstart and Download|Quickstart-and-Download]] — Download selectively from Hugging Face, run the Python SDK, or play ROS 2 MCAP bags.
 2. [[Sensor Suite and Rig Configurations|Sensor-Suite-and-Rig-Configurations]] — Maini vehicle platform, Rig v1 vs. Rig v2 hardware photos, and verified topic rates.
